@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>自己紹介ページ</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <h1 class="logo">
+          <img src="logo/logo.png" alt="ソーメンロゴ" />
+        </h1>
+        <nav>
+          <ul class="nav-list">
+            <li><a href="#intro">自己紹介</a></li>
+            <li><a href="#skills">スキル</a></li>
+            <li><a href="#contact">連絡先</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="profile-header">
+        <img src="logo/icon.png" alt="ソーメンアイコン" class="profile-icon" />
+
+        <div class="profile-text-block">
+          <div class="profile-name-group">
+            <h2 class="profile-name">ソーメン季節</h2>
+            <p class="profile-title">Web制作見習い/ゲーム制作者</p>
+          </div>
+
+          <p>
+            奈良出身のソーメンです。 現在はHTML/CSSを中心にWeb制作を学びながら、
+            2026年のタイ移住を目標に副業スキルを磨いています。
+          </p>
+        </div>
+      </div>
+
+      <section class="section works-games" id="games" data-say="ここは、私の生みの親、ソーメン季節が趣味で作ったゲームを紹介します！私が大活躍のゲームもあるんですよー！">
+        <!-- 左ラベル（PCで表示） -->
+        <aside class="section-label">ゲーム制作</aside>
+        <!-- スマホ見出し（スマホだけ表示） -->
+        <h2 class="section-title">ゲーム制作</h2>
+
+        <!-- 右：カード一覧 -->
+        <div class="work-gallery">
+          <!-- アルラウネ -->
+          <article class="work-card is-horizontal">
+            <img
+              class="thumb"
+              src="logo/title.png"
+              alt="アルラウネ育成ゲームのサムネイル"
+            />
+            <div class="body">
+              <h3>アルラウネ育成ゲーム</h3>
+              <p class="work-desc">
+                ティラノビルダーで制作したオリジナル育成ADV。
+                キャラクターデザイン／シナリオ／UIまで一人で担当し、複数エンディングを実装。
+              </p>
+              <ul class="tools">
+                <li>ティラノビルダー</li>
+                <li>CLIP STUDIO PAINT</li>
+                <li>Photoshop</li>
+              </ul>
+              <a
+                href="https://novelgame.jp/games/show/10589"
+                class="play-link"
+                target="_blank"
+                >▶ プレイページへ</a
+              >
+            </div>
+          </article>
+
+
+          <!-- 呪い屋（Coming Soon） -->
+<article class="work-card is-horizontal">
+  <img class="thumb" src="logo/comingsoon.png" alt="呪い屋（開発中）のサムネイル">
+  <div class="body">
+    <h3>呪い屋（開発中）</h3>
+    <p class="work-desc">
+実写素材×選択式の短編ADVを制作中。  
+倫理観をテーマにしたオリジナルゲーム。
+    </p>
+    <ul class="tools">
+      <li>ティラノビルダー</li>
+    </ul>
+    <div class="coming-soon">Coming Soon</div>
+  </div>
+</article>
+</section>
+
+<section class="section works-writing" id="writing" data-say="ここはライティングの実績コーナー。読みやすさと誠実さがモットー！SEOも意識してます！">
+  <!-- 左ラベル（PCで表示） -->
+  <aside class="section-label">ライティング</aside>
+  <!-- スマホ見出し（スマホだけ表示） -->
+  <h2 class="section-title">ライティング</h2>
+
+  <!-- 右：カード一覧 -->
+  <div class="work-gallery">
+    <!-- 実績1：SEO記事 -->
+    <article class="work-card is-horizontal">
+      <img
+        class="thumb"
+        src="logo/writing.png"
+        alt="SEO記事のイメージサムネイル"
+      />
+      <div class="body">
+        <h3>monovoヘアトニックブラックシャンプーについて解説させていただいた記事です。</h3>
+        <p class="work-desc">
+          媒体：某美容系サイト<br>
+          文字数：約4,700字<br>
+          ジャンル：美容／ヘアケア<br>
+          実際にシャンプーを使用した人達のレビューに加え、効果や成分を調査し解説。読者が購入判断できるよう意識して執筆。
+        </p>
+        <ul class="tools">
+          <li>美容</li>
+          <li>ヘアケア</li>
+        </ul>
+        <!-- 実サンプルがあればリンク化 -->
+        <a href="https://drive.google.com/file/d/15gpia3MwsY9Ntm6PHqnpmwAbuctQGYhH/view?usp=drive_link" class="play-link" target="_blank">▶ 記事サンプルを見る</a>
+      </div>
+    </article>
+
+    <!-- 実績2：レビュー記事 -->
+    <article class="work-card is-horizontal">
+      <img
+        class="thumb"
+        src="logo/writing.png"
+        alt="レビュー記事のイメージサムネイル"
+      />
+      <div class="body">
+        <h3>エアガンのメーカー東京マルイ様について解説させていただいた記事です。</h3>
+        <p class="work-desc">
+          媒体：某ホビー系サイト<br>
+          文字数：約10,500字<br>
+          ジャンル：ホビー／製品解説<br>
+          概要：東京マルイの歴史や代表的製品をリサーチし、初心者でも理解できるように構成した長文記事。
+        </p>
+        <ul class="tools">
+          <li>ホビー解説</li>
+        </ul>
+        <a href="https://docs.google.com/document/d/1o0ucBa8mhOL2rrzybij6w9ef2H8IDSL8lpWIXnkLp58/edit?usp=sharing" class="play-link" target="_blank">▶ 記事サンプルを見る</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section works-programming" id="programming" data-say="ここはプログラミングの成果。模写もがんばりました！">
+  <!-- 左ラベル（PCで表示） -->
+  <aside class="section-label">プログラミング</aside>
+  <!-- スマホ見出し（スマホだけ表示） -->
+  <h2 class="section-title">プログラミング</h2>
+
+  <!-- 右：カード一覧 -->
+  <div class="work-gallery">
+    <!-- 実績1：サイト模写 -->
+    <article class="work-card is-horizontal">
+      <img class="thumb" src="logo/qr-code.png" alt="模写サイトのサムネイル">
+      <div class="body">
+        <h3>Webサイト模写</h3>
+        <p class="work-desc">
+          Frontend Mentornの一番最初の、チャレンジになります。
+          シンプルな制作物ですが、これでも右往左往しながら作りました！
+        </p>
+        <ul class="tools">
+          <li>HTML</li><li>CSS</li><li>Figma</li>
+        </ul>
+        <div class="actions">
+          <a href="https://somekisetu.github.io/qr-code-component/" class="play-link" target="_blank">▶ サイトを見る</a>
+          <a href="https://github.com/somekisetu/qr-code-component" class="play-link" target="_blank">▶ コーディングを見る</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 実績2：ポートフォリオサイト -->
+    <article class="work-card is-horizontal">
+      <img class="thumb" src="logo/build.png" alt="ポートフォリオサイトのサムネイル">
+      <div class="body">
+        <h3>ポートフォリオサイト</h3>
+        <p class="work-desc">
+          より難しい、サイト作りに挑戦しました。
+          ボタンの色や、背景にこだわりました！
+        </p>
+        <ul class="tools">
+          <li>HTML</li><li>CSS</li><li>JavaScript（予定）</li>
+        </ul>
+        <div class="actions">
+          <a href="https://somekisetu.github.io/huddle-landing-page/" class="play-link" target="_blank">▶ サイトを見る</a>
+          <a href="https://github.com/somekisetu/huddle-landing-page" class="play-link" target="_blank">▶ コーディングを見る</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 実績3：学習ミニプロジェクト -->
+    <article class="work-card is-horizontal">
+      <img class="thumb" src="logo/meeting.png" alt="学習プロジェクトのサムネイル">
+      <div class="body">
+        <h3>ミニWebアプリ（学習成果）</h3>
+        <p class="work-desc">
+          実際の案件の流れを掴むためにfigmaを利用して制作しました。
+          お手本のサイトをfigmaで図り、作っています。
+          全画面前提で作っているので、全画面表示でご覧ください
+        </p>
+        <ul class="tools">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li>
+        </ul>
+        <div class="actions">
+          <a href="https://somekisetu.github.io/meet-landing/" class="play-link" target="_blank">▶ サイトを見る</a>
+          <a href="https://github.com/somekisetu/meet-landing" class="play-link" target="_blank">▶ コーディングを見る</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div id="mascot" aria-live="polite">
+  <img src="logo/pattun.png" data-success-src="logo/pattun-smile.png" alt="アルラウネのイラスト" />
+  <div class="bubble">こんにちは！</div>
+</div>
+
+<!-- 重複していたプレースホルダーのセクションを削除しました（実体のあるセクションに data-say を付与） -->
+
+<script>
+(() => {
+  const mascot = document.getElementById('mascot');
+  if (!mascot) return;
+  const bubble = mascot.querySelector('.bubble');
+
+  // --- 右の空間に常に固定（左座標を計算） ---
+  function setLeftToContentEdge() {
+    const sec = document.querySelector('.section'); // 最初のセクションを基準
+    if (!sec) return;
+    const r = sec.getBoundingClientRect();
+    const left = r.right + 24;                 // 右カラムの外側 24px
+    document.documentElement.style.setProperty('--mascot-left', left + 'px');
+  }
+
+  // --- セクションのやや上(20%)あたりにY位置をクランプ ---
+  function setTopBySection(sec) {
+    const r = sec.getBoundingClientRect();
+    const candidate = r.top + r.height * 0.20; // もう少し上に出すなら 0.15 などに
+    const top = Math.max(60, Math.min(candidate, window.innerHeight - 200));
+    document.documentElement.style.setProperty('--mascot-top', top + 'px');
+  }
+
+  // --- IntersectionObserver: セクション中央付近で切替 ---
+  let sections = [];
+
+  // 現在見えている度合いを保持して、最も見えているセクションを常に採用
+  const ratioMap = new Map();
+  let activeTarget = null;
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      ratioMap.set(e.target, e.isIntersecting ? e.intersectionRatio : 0);
+    });
+
+    // 最も見えているセクションを選ぶ（同率なら画面中央に近い方）
+    const viewportCenter = window.innerHeight / 2;
+    let best = null;
+    let bestRatio = 0;
+    let bestCenterDist = Infinity;
+    sections.forEach((sec) => {
+      const ratio = ratioMap.get(sec) || 0;
+      if (ratio <= 0) return;
+      const r = sec.getBoundingClientRect();
+      const center = r.top + r.height / 2;
+      const dist = Math.abs(center - viewportCenter);
+      if (
+        ratio > bestRatio ||
+        (ratio === bestRatio && dist < bestCenterDist)
+      ) {
+        best = sec;
+        bestRatio = ratio;
+        bestCenterDist = dist;
+      }
+    });
+
+    if (best && best !== activeTarget) {
+      activeTarget = best;
+      const msg = best.dataset.say?.trim();
+      if (msg) bubble.textContent = msg;
+      // 縦位置は固定して上下に動かさない
+    }
+  }, {
+    threshold: [0, 0.15, 0.3, 0.6, 0.9],
+    rootMargin: '-20% 0px -20% 0px'
+  });
+
+  function initSections(){
+    sections = [...document.querySelectorAll('section.section[data-say]')];
+    if (sections.length && bubble) {
+      bubble.textContent = (sections[0].dataset.say || '').trim();
+    }
+    sections.forEach(s => io.observe(s));
+  }
+
+  // 初期化（スクリプト読み込み時点＋ロード後にも再取得）
+  initSections();
+  window.addEventListener('load', initSections);
+
+  // 画面サイズが変わったら右の空間に合わせ直す
+  window.addEventListener('resize', setLeftToContentEdge, { passive: true });
+  window.addEventListener('load', setLeftToContentEdge);
+  setLeftToContentEdge();
+
+  // ★「勝手に消える」対策：常に表示にしておく
+  mascot.classList.add('show');  // CSSで .show に依存してるなら残す
+})();
+</script>
+
+
+
+      <section class="section contact" id="contact" data-say="お問い合わせはこちらから！送信成功で、私の表情も変わるかも？">
+        <aside class="section-label">連絡先</aside>
+        <h2 class="section-title">連絡先</h2>
+
+        <div class="contact-card">
+          <div class="contact-header">
+            <h3>お問い合わせフォーム</h3>
+            <p>お仕事のご相談・ご質問など、以下のフォームからお気軽にお送りください。</p>
+          </div>
+
+          <form id="contact-form" class="contact-form" data-endpoint="https://formsubmit.co/ajax/shigetotoro91@gmail.com" data-service="formsubmit">
+            <div class="field">
+              <label for="cf-name">お名前</label>
+              <input id="cf-name" name="name" type="text" placeholder="例）山田 太郎" required />
+              <div class="error" aria-live="polite"></div>
+            </div>
+
+            <div class="field">
+              <label for="cf-email">メールアドレス</label>
+              <input id="cf-email" name="email" type="email" placeholder="you@example.com" required />
+              <div class="error" aria-live="polite"></div>
+            </div>
+
+            <div class="field">
+              <label for="cf-subject">件名</label>
+              <input id="cf-subject" name="subject" type="text" placeholder="件名" required />
+              <div class="error" aria-live="polite"></div>
+            </div>
+
+            <div class="field">
+              <label for="cf-message">メッセージ</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="ご用件をご記入ください" required></textarea>
+              <div class="error" aria-live="polite"></div>
+            </div>
+
+            <div class="actions">
+              <button type="submit" class="submit-btn">送信する</button>
+              <a id="mailto-fallback" class="mailto-fallback" href="#" hidden>メーラーが開かない場合はこちら</a>
+              <a id="gmail-fallback" class="mailto-fallback" href="#" target="_blank" rel="noopener" hidden>Gmailで送る</a>
+              <a id="outlook-fallback" class="mailto-fallback" href="#" target="_blank" rel="noopener" hidden>Outlook（Web）で送る</a>
+              <span class="form-status" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <script>
+        // 連絡先: 問い合わせフォーム送信
+        (function(){
+          var form = document.getElementById('contact-form');
+          if(!form) return;
+
+          var statusEl = form.querySelector('.form-status');
+          var endpoint = form.getAttribute('data-endpoint') || '';
+          var fallbackEmail = 'shigetotoro91@gmail.com'; // ← あなたの受信先に変更
+          var mailtoFallbackLink = document.getElementById('mailto-fallback');
+          var gmailFallbackLink = document.getElementById('gmail-fallback');
+          var outlookFallbackLink = document.getElementById('outlook-fallback');
+
+          function setStatus(msg, state){
+            statusEl.textContent = msg || '';
+            if(state){ statusEl.dataset.state = state; } else { statusEl.removeAttribute('data-state'); }
+          }
+
+          function showError(input, message){
+            var field = input.closest('.field');
+            if(!field) return;
+            field.classList.add('has-error');
+            var err = field.querySelector('.error');
+            if(err){ err.textContent = message || ''; }
+          }
+          function clearErrors(){
+            form.querySelectorAll('.field').forEach(function(f){
+              f.classList.remove('has-error');
+              var e = f.querySelector('.error'); if(e) e.textContent='';
+            });
+          }
+          function isEmail(v){ return /.+@.+\..+/.test(v); }
+
+          function validate(){
+            clearErrors();
+            var ok = true;
+            var name = form.name, email = form.email, subject = form.subject, message = form.message;
+            if(!name.value.trim()){ showError(name, 'お名前を入力してください'); ok = false; }
+            if(!email.value.trim() || !isEmail(email.value)){ showError(email, '正しいメールアドレスを入力してください'); ok = false; }
+            if(!subject.value.trim()){ showError(subject, '件名を入力してください'); ok = false; }
+            if(!message.value.trim()){ showError(message, 'メッセージを入力してください'); ok = false; }
+            return ok;
+          }
+
+          form.addEventListener('submit', function(e){
+            e.preventDefault();
+            if(!validate()) return;
+
+            var data = new FormData(form);
+            if(endpoint){
+              setStatus('送信中...', 'sending');
+              var service = (form.getAttribute('data-service') || '').toLowerCase();
+              var fetchOptions = { method:'POST', headers:{ 'Accept':'application/json' } };
+              if (service === 'formsubmit') {
+                var obj = {};
+                data.forEach(function(v,k){ obj[k] = v; });
+                fetchOptions.headers['Content-Type'] = 'application/json';
+                fetchOptions.body = JSON.stringify(obj);
+              } else {
+                fetchOptions.body = data;
+              }
+              fetch(endpoint, fetchOptions)
+                .then(function(r){
+                  if(r.ok){
+                    form.reset();
+                    setStatus('送信しました。ありがとうございます！', 'success');
+                    var b=document.querySelector('#mascot .bubble');
+                    if(b){ b.textContent='送信ありがとうございます！折り返しご連絡します。'; }
+                    // 成功時にマスコット画像を差し替え（data-success-srcがある場合）
+                    var img=document.querySelector('#mascot img');
+                    if(img){
+                      var orig=img.getAttribute('data-original-src') || img.getAttribute('src');
+                      img.setAttribute('data-original-src', orig);
+                      var next=img.getAttribute('data-success-src');
+                      if(next && next!==img.getAttribute('src')){
+                        img.style.opacity='0';
+                        setTimeout(function(){ img.setAttribute('src', next); }, 120);
+                        img.addEventListener('load', function onl(){ img.removeEventListener('load', onl); img.style.opacity='1'; }, { once:true });
+                        // 一定時間後に元画像へ戻す
+                        var revertAfterMs=8000;
+                        window.clearTimeout(img._revertTimer);
+                        img._revertTimer=window.setTimeout(function(){
+                          var back=img.getAttribute('data-original-src');
+                          if(back && img.getAttribute('src')!==back){
+                            img.style.opacity='0';
+                            setTimeout(function(){ img.setAttribute('src', back); }, 120);
+                            img.addEventListener('load', function onl2(){ img.removeEventListener('load', onl2); img.style.opacity='1'; }, { once:true });
+                          } else {
+                            img.style.opacity='1';
+                          }
+                        }, revertAfterMs);
+                      }
+                    }
+                  }
+                  else { return r.json().then(function(j){ throw new Error((j && (j.error||j.message)) || '送信に失敗しました'); }); }
+                })
+                .catch(function(err){ setStatus('送信に失敗しました。時間をおいてお試しください。', 'error'); console.error(err); });
+            } else {
+              // backend未設定時は mailto にフォールバック
+              var subject = encodeURIComponent(form.subject.value);
+              var body = encodeURIComponent('お名前: ' + form.name.value + '\nメール: ' + form.email.value + '\n\n' + form.message.value);
+              var to = encodeURIComponent(fallbackEmail);
+              var mailtoUrl = 'mailto:' + to + '?subject=' + subject + '&body=' + body;
+              var gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + to + '&su=' + subject + '&body=' + body;
+              var outlookUrl = 'https://outlook.office.com/mail/deeplink/compose?to=' + to + '&subject=' + subject + '&body=' + body;
+              setStatus('メールアプリを起動します。開かない場合は「既定のアプリ」設定をご確認ください。', 'sending');
+              try { window.location.href = mailtoUrl; } catch(_) {}
+              if (mailtoFallbackLink) {
+                mailtoFallbackLink.href = mailtoUrl;
+                mailtoFallbackLink.hidden = false;
+              }
+              if (gmailFallbackLink) {
+                gmailFallbackLink.href = gmailUrl;
+                gmailFallbackLink.hidden = false;
+              }
+              if (outlookFallbackLink) {
+                outlookFallbackLink.href = outlookUrl;
+                outlookFallbackLink.hidden = false;
+              }
+            }
+          });
+        })();
+      </script>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 ソーメン</p>
+    </footer>
+  </body>
+</html>
